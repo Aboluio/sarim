@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Brota </title>
+    <link rel="icon" href="icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+</head>
+<style>
+    * {
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+        font-family: "DM Serif Text", serif;
+    }
+
+    nav {
+        background-color: #ebe1d5;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0px 40px;
+        transition: 0.6s;
+        box-shadow: 0px 0px 5px 1px black;
+
+    }
+
+    ul {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    ul li {
+        list-style-type: none;
+    }
+
+    li a {
+        color: #a9948f;
+        text-decoration: none;
+        padding: 13px 22px;
+        font-size: 21px;
+        text-shadow: 1px 1px 1px #7a6e6e;
+        transition: 0.4s cubic-bezier(0.54, 0.13, 0.52, 0.69);
+    }
+
+    li a:hover {
+        background-color: rgb(211, 189, 174);
+        border-radius: 20px;
+        color: #b18363;
+        box-shadow: 1px 1px 1px 1px rgb(144, 118, 94);
+        transform: scale(0.8);
+
+    }
+
+    .btn_nav {
+        text-decoration: none;
+        background-color: #b18363;
+        padding: 15px 25px;
+        border: none;
+        border-radius: 20px;
+        align-items: center;
+        color: #f1e9d5;
+        margin-left: 20px;
+        font-size: 18px;
+        box-shadow: 1px 3px 4px #7a6e6e;
+        transition: 0.4s cubic-bezier(0.54, 0.13, 0.52, 0.69);
+    }
+
+    .btn_nav:hover {
+        color: #d1c3c0;
+        background-color: #ab8973;
+        transform: scale(1.1);
+        box-shadow: 2px 1px 4px rgb(145 103 90);
+    }
+
+    .nav_img {
+        width: 127px;
+        height: 100px;
+    }
+
+    .toogle {
+        display: none;
+        color: white;
+    }
+     .herosection{
+            display: grid;
+            grid-template-columns: 1fr 1fr;        
+        }
+        .left{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            text-align: center;
+            padding: 15px;
+
+        }
+
+
+
+    @media (max-width:866px) {
+        ul {
+
+            flex-direction: column;
+            position: absolute;
+            top: 101px;
+            left: 0px;
+            background-color: #ebe1d5;
+            width: 100%;
+            align-items: flex-start;
+            justify-content: center;
+            padding: 20px 30px;
+        }
+
+        .btn_nav {
+            margin-left: 9px
+        }
+
+        .toogle {
+            display: block;
+            cursor: pointer;
+            font-size: 26px;
+            color: black;
+        }
+        
+
+        nav {
+            justify-content: space-between;
+            padding: 0px 30px;
+            box-shadow:none;
+        }       
+    }
+
+</style>
+
+<body>
+    <nav>
+        <img class="nav_img" src="logo (2).png" alt="logo">
+        <div class="toogle"><i class="fa-solid fa-bars"></i></div>
+
+        <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="">Menu</a></li>
+            <li><a href="">About Us</a></li>
+            <li><a href="">Contact</a></li>
+            <a class="btn_nav" href="">Order Now </a>
+        </ul>
+    </nav>
+    <!-- banner section
+     <div class="herosection">
+        <div class="left">
+            <h2>the coffe</h2>
+            <h2>Lorem, ipsum</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Est beatae ea sequi, nemo esse qui iste rem ut quia voluptates exercitationem! Aspernatur quod ut optio molestiae debitis nostrum eos quae.</p>
+        </div>
+        <div class="right">
+            <img src="logo (2).png" alt="">
+        </div>
+     </div> -->
+
+</body>
+
+</html>
